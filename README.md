@@ -1,6 +1,6 @@
 # Overspending-Alert-System
 
-# FinTrack AI Dashboard
+
 
 An AI-powered overspending alert system designed to provide predictive financial insights, transaction monitoring, analytics, and personalized user experiences through a modern mobile-first interface.
 
